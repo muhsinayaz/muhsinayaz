@@ -23,9 +23,8 @@ Hi there
 
 - 🔭 I'm interested in <strong> Artificial Intelligence </strong> and <strong> Data Science.</strong>
 - 🌱 I love <strong> research </strong> and <strong> development.</strong>
-- 🤔 I am currently looking for a  <strong> job. </strong>
 - 💬 Ask me about anything.
-- 📫 How to reach me: mhsnayz@gmail.com
+- 📫 Reach me on LinkedIn (link below).
 - 🌍 I'm based in <strong> Turkey.</strong>
 
 <a href="https://www.linkedin.com/in/muhsinayaz" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"></a> 
