@@ -2,6 +2,10 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Inconsolata&pause=1000&color=82F73B&center=true&vCenter=true&width=435&lines=Hello,+I'm+Muhsin+Ayaz;Senior+Business+Analyst" alt="Typing SVG" /></a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/muhsinayaz/muhsinayaz/main/workflow.svg" width="100%" alt="Animation: a requirement becomes criteria, is built, fails a test, is fixed, passes and is signed off" />
+</p>
+
 ## Hi, I'm Muhsin
 
 Senior Business Analyst based in Istanbul. I started in a warehouse in 2017, moved through e-commerce operations,
@@ -46,10 +50,28 @@ Tools for the path from a requirement to a signed-off release, built with Claude
 **Building**
 
 <p>
-  <img height="34" src="https://skillicons.dev/icons?i=py,ts,js,cs,dotnet,nodejs,react,angular,astro,tailwind,vite&perline=11" alt="Python, TypeScript, JavaScript, C#, .NET, Node.js, React, Angular, Astro, Tailwind CSS, Vite" />
-</p>
-<p>
-  <img height="34" src="https://skillicons.dev/icons?i=html,css,sqlite,sklearn,powershell,git,github,githubactions,cloudflare,vscode,windows&perline=11" alt="HTML, CSS, SQLite, scikit-learn, PowerShell, Git, GitHub, GitHub Actions, Cloudflare, VS Code, Windows" />
+  <img height="32" src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" />
+  <img height="32" src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" />
+  <img height="32" src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" />
+  <img height="32" src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" />
+  <img height="32" src="https://skillicons.dev/icons?i=dotnet" alt=".NET" title=".NET" />
+  <img height="32" src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" />
+  <img height="32" src="https://skillicons.dev/icons?i=react" alt="React" title="React" />
+  <img height="32" src="https://skillicons.dev/icons?i=angular" alt="Angular" title="Angular" />
+  <img height="32" src="https://skillicons.dev/icons?i=astro" alt="Astro" title="Astro" />
+  <img height="32" src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img height="32" src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite" />
+  <img height="32" src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" />
+  <img height="32" src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" />
+  <img height="32" src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" title="SQLite" />
+  <img height="32" src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" title="scikit-learn" />
+  <img height="32" src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" title="PowerShell" />
+  <img height="32" src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" />
+  <img height="32" src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" />
+  <img height="32" src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions" />
+  <img height="32" src="https://skillicons.dev/icons?i=cloudflare" alt="Cloudflare" title="Cloudflare" />
+  <img height="32" src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" />
+  <img height="32" src="https://skillicons.dev/icons?i=windows" alt="Windows" title="Windows" />
 </p>
 
 ![Snake animation](https://github.com/muhsinayaz/muhsinayaz/blob/output/github-contribution-grid-snake-dark.svg)
