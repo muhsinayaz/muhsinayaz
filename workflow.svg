@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 212" role="img" aria-label="A requirement becomes criteria, is built, fails a test, is fixed, passes and is signed off">
+<style>
+.k0{fill:#10161f;stroke:#2b3440}
+.z{fill:#18202b;stroke:#3a4553;stroke-width:2}
+.i{fill:none;stroke:#8794a4;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ad,.m{font-family:ui-monospace,Consolas,Menlo,monospace;text-anchor:middle}
+.ad{font-size:16px;fill:#aeb9c6}
+.m{font-size:18px;fill:#82f73b}
+.k{fill:#ff7b72}
+.y circle{fill:#17301a;stroke:#82f73b;stroke-width:2}
+.y .i circle{fill:none;stroke-width:2.4}
+.y .i{stroke:#82f73b}
+.h{fill:none;stroke:#ff7b72;stroke-width:2.4;stroke-linecap:round}
+.h circle{fill:#351a1d}
+.t{fill:#f0ffe6;stroke:#82f73b;stroke-width:4}
+.a{opacity:0;animation-duration:16s;animation-iteration-count:infinite;animation-timing-function:linear}
+.g{animation:git 16s linear infinite}
+@keyframes git{0%{transform:translate(72px,92px)}4%{transform:translate(72px,92px)}5%{transform:translate(100.8px,121px)}11%{transform:translate(187.2px,121px)}12%{transform:translate(216px,92px)}17%{transform:translate(216px,92px)}18%{transform:translate(244.8px,121px)}24%{transform:translate(331.2px,121px)}25%{transform:translate(360px,92px)}31%{transform:translate(360px,92px)}32%{transform:translate(388.8px,121px)}38%{transform:translate(475.2px,121px)}39%{transform:translate(504px,92px)}46%{transform:translate(504px,92px)}48%{transform:translate(477.504px,67px)}50%{transform:translate(432px,60px)}52%{transform:translate(386.496px,67px)}54%{transform:translate(360px,92px)}60%{transform:translate(360px,92px)}61%{transform:translate(388.8px,121px)}67%{transform:translate(475.2px,121px)}68%{transform:translate(504px,92px)}74%{transform:translate(504px,92px)}75%{transform:translate(532.8px,121px)}81%{transform:translate(619.2px,121px)}82%{transform:translate(648px,92px)}100%{transform:translate(648px,92px)}}
+@keyframes belir{0%{opacity:0}2%{opacity:1}97%{opacity:1}100%{opacity:0}}
+@keyframes n0{0%{opacity:0}1%{opacity:0}2%{opacity:1}97%{opacity:1}100%{opacity:0}}
+@keyframes n1{0%{opacity:0}12%{opacity:0}13%{opacity:1}97%{opacity:1}100%{opacity:0}}
+@keyframes n2{0%{opacity:0}25%{opacity:0}26%{opacity:1}97%{opacity:1}100%{opacity:0}}
+@keyframes n3{0%{opacity:0}68%{opacity:0}69%{opacity:1}97%{opacity:1}100%{opacity:0}}
+@keyframes n4{0%{opacity:0}82%{opacity:0}83%{opacity:1}97%{opacity:1}100%{opacity:0}}
+@keyframes hata{0%{opacity:0}39%{opacity:0}40%{opacity:1}54%{opacity:1}56%{opacity:0}100%{opacity:0}}
+@keyframes m0{0%{opacity:0}1%{opacity:0}2%{opacity:1}11%{opacity:1}12%{opacity:0}100%{opacity:0}}
+@keyframes m1{0%{opacity:0}12%{opacity:0}13%{opacity:1}24%{opacity:1}25%{opacity:0}100%{opacity:0}}
+@keyframes m2{0%{opacity:0}25%{opacity:0}26%{opacity:1}38%{opacity:1}39%{opacity:0}100%{opacity:0}}
+@keyframes m3{0%{opacity:0}39%{opacity:0}40%{opacity:1}53%{opacity:1}54%{opacity:0}100%{opacity:0}}
+@keyframes m4{0%{opacity:0}54%{opacity:0}55%{opacity:1}67%{opacity:1}68%{opacity:0}100%{opacity:0}}
+@keyframes m5{0%{opacity:0}68%{opacity:0}69%{opacity:1}81%{opacity:1}82%{opacity:0}100%{opacity:0}}
+@keyframes m6{0%{opacity:0}82%{opacity:0}83%{opacity:1}97%{opacity:1}98%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.a,.g{animation:none}.y,.son{opacity:1}.t{opacity:0}}
+</style>
+<rect x="1" y="1" width="718" height="210" rx="14" class="k0"/>
+<path d="M72 92H648" stroke="#3a4553" stroke-width="2"/>
+<g transform="translate(72 92)"><circle r="29" class="z"/><g class="i"><path d="M-9-13h12l7 7v19h-19z M-4-1h9 M-4 5h9"/></g></g><text x="72" y="146" class="ad">Requirement</text><g transform="translate(216 92)"><circle r="29" class="z"/><g class="i"><path d="M-12-8l3 3 5-6 M-12 6l3 3 5-6 M2-7h11 M2 7h11"/></g></g><text x="216" y="146" class="ad">Criteria</text><g transform="translate(360 92)"><circle r="29" class="z"/><g class="i"><path d="M-6-8l-8 8 8 8 M6-8l8 8-8 8 M3-12l-6 24"/></g></g><text x="360" y="146" class="ad">Build</text><g transform="translate(504 92)"><circle r="29" class="z"/><g class="i"><circle cx="-2" cy="-2" r="9"/><path d="M5 5l8 8"/></g></g><text x="504" y="146" class="ad">Test</text><g transform="translate(648 92)"><circle r="29" class="z"/><g class="i"><path d="M-12 1l8 8 16-17"/></g></g><text x="648" y="146" class="ad">Sign-off</text>
+<g class="y a" style="animation-name:n0"><g transform="translate(72 92)"><circle r="29"/><g class="i"><path d="M-9-13h12l7 7v19h-19z M-4-1h9 M-4 5h9"/></g></g></g><g class="y a" style="animation-name:n1"><g transform="translate(216 92)"><circle r="29"/><g class="i"><path d="M-12-8l3 3 5-6 M-12 6l3 3 5-6 M2-7h11 M2 7h11"/></g></g></g><g class="y a" style="animation-name:n2"><g transform="translate(360 92)"><circle r="29"/><g class="i"><path d="M-6-8l-8 8 8 8 M6-8l8 8-8 8 M3-12l-6 24"/></g></g></g><g class="y a" style="animation-name:n3"><g transform="translate(504 92)"><circle r="29"/><g class="i"><circle cx="-2" cy="-2" r="9"/><path d="M5 5l8 8"/></g></g></g><g class="y a" style="animation-name:n4"><g transform="translate(648 92)"><circle r="29"/><g class="i"><path d="M-12 1l8 8 16-17"/></g></g></g>
+<g class="h a" style="animation-name:hata"><path d="M504 58C490 22 374 22 360 58" stroke-dasharray="5 6"/><g transform="translate(504 92)"><circle r="29"/><path d="M-9-9l18 18M9-9l-18 18"/></g></g>
+<g class="g"><circle r="8" cy="-29" class="t a" style="animation-name:belir"/></g>
+<text x="360" y="190" class="m a  ara" style="animation-name:m0">A request comes in</text><text x="360" y="190" class="m a  ara" style="animation-name:m1">Rules become testable criteria</text><text x="360" y="190" class="m a  ara" style="animation-name:m2">The team builds it</text><text x="360" y="190" class="m a k ara" style="animation-name:m3">One criterion fails: back to build</text><text x="360" y="190" class="m a  ara" style="animation-name:m4">Fixed, on its way to test again</text><text x="360" y="190" class="m a  ara" style="animation-name:m5">Every criterion passes</text><text x="360" y="190" class="m a  son" style="animation-name:m6">Signed off: Go</text>
+</svg>
