@@ -24,11 +24,6 @@ Tools for the path from a requirement to a signed-off release, built with Claude
 | [uat-desk](https://github.com/muhsinayaz/uat-desk) | Runs a UAT session in the browser and prints the sign-off page. [Try it](https://muhsinayaz.github.io/uat-desk/) |
 | [sla-radar](https://github.com/muhsinayaz/sla-radar) | Predicts which open workflow cases will miss their deadline, from an event log |
 
-<p>
-  <a href="https://github.com/muhsinayaz/criteria-coverage"><img src="https://raw.githubusercontent.com/muhsinayaz/criteria-coverage/main/docs/report.png" width="49%" alt="criteria-coverage report" /></a>
-  <a href="https://github.com/muhsinayaz/uat-desk"><img src="https://raw.githubusercontent.com/muhsinayaz/uat-desk/main/docs/run.png" width="49%" alt="Running a test case in UAT Desk" /></a>
-</p>
-
 ## Tech I use
 
 **Analysis and testing**
@@ -51,10 +46,10 @@ Tools for the path from a requirement to a signed-off release, built with Claude
 **Building**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cs,dotnet,nodejs,react,angular,astro,tailwind,vite&perline=11" alt="Python, TypeScript, JavaScript, C#, .NET, Node.js, React, Angular, Astro, Tailwind CSS, Vite" />
+  <img height="34" src="https://skillicons.dev/icons?i=py,ts,js,cs,dotnet,nodejs,react,angular,astro,tailwind,vite&perline=11" alt="Python, TypeScript, JavaScript, C#, .NET, Node.js, React, Angular, Astro, Tailwind CSS, Vite" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,sqlite,sklearn,powershell,git,github,githubactions,cloudflare,vscode,windows&perline=11" alt="HTML, CSS, SQLite, scikit-learn, PowerShell, Git, GitHub, GitHub Actions, Cloudflare, VS Code, Windows" />
+  <img height="34" src="https://skillicons.dev/icons?i=html,css,sqlite,sklearn,powershell,git,github,githubactions,cloudflare,vscode,windows&perline=11" alt="HTML, CSS, SQLite, scikit-learn, PowerShell, Git, GitHub, GitHub Actions, Cloudflare, VS Code, Windows" />
 </p>
 
 ![Snake animation](https://github.com/muhsinayaz/muhsinayaz/blob/output/github-contribution-grid-snake-dark.svg)
