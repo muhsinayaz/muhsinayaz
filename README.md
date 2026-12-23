@@ -13,17 +13,48 @@ IT and data, and now analyze and test enterprise approval workflows.
 - Testing: test cases traced back to acceptance criteria, UAT preparation, end-to-end automation with Playwright.
 - AI-assisted analysis: Claude Code agents draft and check my analysis and test work. I review every output before anyone relies on it.
 
-## Tech I use
+## Open source
+
+Tools for the path from a requirement to a signed-off release, built with Claude Code.
+
+| Project | What it does |
+|---|---|
+| [analyst-skills](https://github.com/muhsinayaz/analyst-skills) | Claude Code plugin that writes testable acceptance criteria and flags vague wording |
+| [criteria-coverage](https://github.com/muhsinayaz/criteria-coverage) | Playwright reporter that shows which acceptance criteria are covered, failing or untested |
+| [uat-desk](https://github.com/muhsinayaz/uat-desk) | Runs a UAT session in the browser and prints the sign-off page. [Try it](https://muhsinayaz.github.io/uat-desk/) |
+| [sla-radar](https://github.com/muhsinayaz/sla-radar) | Predicts which open workflow cases will miss their deadline, from an event log |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cs,react,astro,html,css,git,github,vscode,windows&perline=12" alt="Python, TypeScript, JavaScript, C#, React, Astro, HTML, CSS, Git, GitHub, VS Code, Windows" />
+  <a href="https://github.com/muhsinayaz/criteria-coverage"><img src="https://raw.githubusercontent.com/muhsinayaz/criteria-coverage/main/docs/report.png" width="49%" alt="criteria-coverage report" /></a>
+  <a href="https://github.com/muhsinayaz/uat-desk"><img src="https://raw.githubusercontent.com/muhsinayaz/uat-desk/main/docs/run.png" width="49%" alt="Running a test case in UAT Desk" /></a>
 </p>
 
+## Tech I use
+
+**Analysis and testing**
+
 <p>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
+</p>
+
+**AI tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex_CLI-111111?style=for-the-badge" alt="Codex CLI" />
+  <img src="https://img.shields.io/badge/Gemini-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/MCP-444444?style=for-the-badge" alt="Model Context Protocol" />
+</p>
+
+**Building**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cs,dotnet,nodejs,react,angular,astro,tailwind,vite&perline=11" alt="Python, TypeScript, JavaScript, C#, .NET, Node.js, React, Angular, Astro, Tailwind CSS, Vite" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,sqlite,sklearn,powershell,git,github,githubactions,cloudflare,vscode,windows&perline=11" alt="HTML, CSS, SQLite, scikit-learn, PowerShell, Git, GitHub, GitHub Actions, Cloudflare, VS Code, Windows" />
 </p>
 
 ![Snake animation](https://github.com/muhsinayaz/muhsinayaz/blob/output/github-contribution-grid-snake-dark.svg)
