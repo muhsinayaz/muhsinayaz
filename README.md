@@ -43,7 +43,7 @@ Tools for the path from a requirement to a signed-off release, built with Claude
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex_CLI-111111?style=for-the-badge" alt="Codex CLI" />
+  <img src="https://img.shields.io/badge/Codex_CLI-6E56CF?style=for-the-badge" alt="Codex CLI" />
   <img src="https://img.shields.io/badge/Gemini-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/MCP-444444?style=for-the-badge" alt="Model Context Protocol" />
 </p>
